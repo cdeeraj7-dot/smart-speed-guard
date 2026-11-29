@@ -1,0 +1,34 @@
+{
+  "selected_model": "decision_tree",
+  "selected_model_name": "Decision Tree",
+  "selected_model_path": "/home/sugeetdev/Desktop/Deeraj Project/smart-speed-guard/driver-behaviour-analytics/ai/models/model_deployed.json",
+  "decision_tree": {
+    "f1_macro": 0.875240973944144,
+    "size_kb": 6.083984375,
+    "inference_us": 3.3368666966756186,
+    "composite_score": 0.9112566854028986
+  },
+  "random_forest": {
+    "f1_macro": 0.8785432707881687,
+    "size_kb": 491.0283203125,
+    "inference_us": 58.49103132883708,
+    "composite_score": 0.5271259624729012
+  },
+  "inference_parity": {
+    "Decision Tree": {
+      "n_samples": 500,
+      "mismatch_count": 0,
+      "agreement_rate": 1.0,
+      "max_probability_delta": 1.1102230246251565e-16,
+      "within_tolerance": true
+    },
+    "Random Forest": {
+      "n_samples": 500,
+      "mismatch_count": 0,
+      "agreement_rate": 1.0,
+      "max_probability_delta": 3.3306690738754696e-16,
+      "within_tolerance": true
+    }
+  },
+  "data_source": "GENERATED_DEVELOPMENT_DATA"
+}

@@ -1,0 +1,28 @@
+# Driver Behaviour Analytics — generated runtime files
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Local runtime database and SQLite write-ahead / shared-memory sidecar files
+# Database contents are runtime history, not a deployment artifact.
+storage/dba.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db-shm
+*.db-wal
+
+# Temporary test / smoke databases
+storage/*_test*.sqlite*
+storage/smoke_test.sqlite*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
